@@ -1,4 +1,4 @@
-"""Wi-Fi backup plan entry, first draft after team review.
+"""Wi-Fi backup plan entry, revised after team review.
 
 Restarting the router was the cliche both reviewers rejected, so
 the backup plan became candlelight, cards, and the story Grandma
