@@ -15,10 +15,12 @@ LINE = (
 
 
 def main() -> None:
-    assert "\n" not in LINE and len(LINE) <= 200, len(LINE)
+    line = LINE.strip()
+    assert line == LINE and "\n" not in line and "  " not in line
+    assert len(line) <= 200, len(line)
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
-        fh.write(LINE + "\n")
+        fh.write(line + "\n")
 
 
 if __name__ == "__main__":
